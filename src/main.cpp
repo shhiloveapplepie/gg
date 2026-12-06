@@ -120,7 +120,7 @@ protected:
 
 		CCPoint delta;
 		if (m_relativeToggle->isToggled()) {
-			delta = { vx, vy };
+			delta = ccp(vx, vy);
 		} else {
 			auto anchor = getAnchor(objs, m_firstObjectToggle->isToggled());
 			CCPoint target = { vx, vy + GROUND_OFFSET };
@@ -174,4 +174,4 @@ class $modify(GoToEditorUI, EditorUI) {
 	void onGoToPosition(CCObject*) {
 		GoToPopup::create(this)->show();
 	}
-}; 
+};
