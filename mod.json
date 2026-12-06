@@ -1,0 +1,26 @@
+{
+	"geode": "5.11.0",
+	"gd": { "win": "2.2081", "android": "2.2081", "mac": "2.2081", "ios": "2.2081" },
+	"version": "v1.0.0",
+	"id": "fuckyou.goto-position",
+	"name": "Go To Position",
+	"developer": "Daddy Claude",
+	"description": "Type exact X and Y coordinates to move selected objects anywhere, with no limits.",
+	"tags": ["editor", "utility"],
+	"settings": {
+		"use-blocks": {
+			"type": "bool",
+			"default": false,
+			"name": "Use Blocks Instead of Units",
+			"description": "Enter coordinates in blocks (1 block = 30 units)."
+		},
+		"button-offset-y": {
+			"type": "float",
+			"default": 40.0,
+			"min": -300.0,
+			"max": 300.0,
+			"name": "Button Vertical Offset",
+			"description": "Moves the editor button up or down."
+		}
+	}
+} 
